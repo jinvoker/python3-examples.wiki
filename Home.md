@@ -28,3 +28,5 @@ Contributions to this repository in the form of code corrections and comments ar
 Wanna add some more example code to the collection , send in yours in a simple and small .py file through a pull request.
 
 Anyone with better modifications of the example code can also fork the whole repository and modify according to their own needs.
+
+This repository is growing and will be continually added with code and corrections over time.
